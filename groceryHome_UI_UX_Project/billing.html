@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="groceryHome - Billing Address">
+    <title>Billing Address - groceryHome</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="billing.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo" onclick="window.location.href='index.html'">
+                <span class="logo-icon">⚡</span>
+                <span>groceryHome</span>
+            </div>
+
+            <div class="navbar-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                
+                <div class="navbar-action cart-action" onclick="window.location.href='index.html'">
+                    <span class="action-icon">🛒</span>
+                    <span class="action-text">Cart</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <main class="billing-content">
+        <div class="billing-container">
+
+            <div class="progress-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Cart</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Address</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Payment</div>
+                </div>
+            </div>
+
+            <div class="billing-layout">
+
+                <div class="billing-form-section">
+                    <h2 class="section-heading">Billing Address</h2>
+                    
+                    <form id="billingForm" class="billing-form">
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+91 9876543210">
+                            </div>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="address">Street Address *</label>
+                            <input type="text" id="address" name="address" required placeholder="House no., Street name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="apartment">Apartment, Suite (Optional)</label>
+                            <input type="text" id="apartment" name="apartment" placeholder="Apartment, suite, unit, etc.">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" required placeholder="City">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="state">State *</label>
+                                <select id="state" name="state" required>
+                                    <option value="">Select State</option>
+                                    <option value="Delhi">Delhi</option>
+                                    <option value="Mumbai">Mumbai</option>
+                                    <option value="Bangalore">Bangalore</option>
+                                    <option value="Pune">Pune</option>
+                                    <option value="Hyderabad">Hyderabad</option>
+                                    <option value="Chennai">Chennai</option>
+                                    <option value="Kolkata">Kolkata</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pincode">PIN Code *</label>
+                                <input type="text" id="pincode" name="pincode" required placeholder="110001" maxlength="6">
+                            </div>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="instructions">Delivery Instructions (Optional)</label>
+                            <textarea id="instructions" name="instructions" rows="3" placeholder="e.g., Ring the doorbell, Call before delivery"></textarea>
+                        </div>
+
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="saveAddress" name="saveAddress">
+                            <label for="saveAddress">Save this address for future orders</label>
+                        </div>
+
+
+                        <div class="form-actions">
+                            <button type="button" class="btn-secondary" onclick="window.location.href='index.html'">
+                                ← Back to Cart
+                            </button>
+                            <button type="submit" class="btn-primary">
+                                Continue to Payment →
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+
+                <div class="order-summary-section">
+                    <h3 class="summary-heading">Order Summary</h3>
+                    
+                    <div class="summary-items" id="summaryItems">
+
+                    </div>
+
+                    <div class="summary-totals">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="summarySubtotal">₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Delivery Fee</span>
+                            <span id="summaryDelivery">₹20</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span id="summaryTotal">₹0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2025 groceryHome. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="billing.js"></script>
+</body>
+</html>

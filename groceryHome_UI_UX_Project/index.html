@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="groceryHome - Your online grocery store for instant delivery">
+    <title>groceryHome - Groceries in Minutes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">⚡</span>
+                <span>groceryHome</span>
+            </div>
+
+            <div class="navbar-search">
+                <span class="search-icon">🔍</span>
+                <input 
+                    type="text" 
+                    class="search-input" 
+                    id="searchInput"
+                    placeholder="Search for products..."
+                >
+            </div>
+
+            <div class="navbar-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                
+                <div class="navbar-action cart-action" id="cartButton">
+                    <span class="action-icon">🛒</span>
+                    <span class="action-text">Cart</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-overlay" id="cartOverlay"></div>
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>🛒 Your Cart</h2>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            
+            <div class="cart-body" id="cartBody">
+
+            </div>
+            
+            <div class="cart-footer">
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery Fee:</span>
+                        <span id="deliveryFee">₹20</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="total">₹0</span>
+                    </div>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+                <button class="clear-cart-btn" id="clearCartBtn">Clear Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <main class="main-content">
+
+        <section class="hero-banner">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <p class="hero-subtitle">FRESH GROCERIES DELIVERED</p>
+                    <h1 class="hero-title">
+                        fresh 🥬<br>
+                        groceries<br>
+                        in minutes
+                    </h1>
+                    <button class="hero-btn">
+                        Shop Now
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <div class="grocery-bag">
+                        <div class="bag">📦</div>
+                        <div class="vegetables">
+                            <span class="veg veg-1">🥬</span>
+                            <span class="veg veg-2">🥕</span>
+                            <span class="veg veg-3">🫑</span>
+                            <span class="veg veg-4">🌽</span>
+                            <span class="veg veg-5">🍅</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="categories-grid" id="categoriesGrid">
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="products-section">
+            <div class="container">
+                <h2 class="section-title" id="productsTitle">All Products</h2>
+                <button class="clear-filter-btn" id="clearFilterBtn" style="display: none;">Clear Filter</button>
+                <div class="products-grid" id="productsGrid">
+
+                </div>
+                <p class="no-products" id="noProducts" style="display: none;">No products found. Try a different search or category.</p>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About groceryHome</h3>
+                <ul>
+                    <li>About Us</li>
+                    <li>Careers</li>
+                    <li>Blog</li>
+                    <li>Press</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>For Customers</h3>
+                <ul>
+                    <li>Order Tracking</li>
+                    <li>FAQs</li>
+                    <li>Contact Us</li>
+                    <li>Terms & Conditions</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>For Partners</h3>
+                <ul>
+                    <li>Partner with Us</li>
+                    <li>Become a Rider</li>
+                    <li>Merchant Portal</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Download App</h3>
+                <ul>
+                    <li>📱 iOS App</li>
+                    <li>🤖 Android App</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 groceryHome. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
